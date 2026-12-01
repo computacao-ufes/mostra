@@ -26,6 +26,13 @@
     local: "CT-XII - Sala de Extensão"
     linkprojetos: "/eventos/PIC1-EC-20262/"
 
+  - nome: "Computação e Sociedade"
+    curso: "Ciência da Computação e Engenharia de Computação"
+    descricao: "Impactos éticos, sociais, econômicos e legais das tecnologias contemporâneas."
+    data: "03/12/2026"
+    local: "Virtual"
+    linkprojetos: "/eventos/COMPSOC-CC-20262/"
+
 
 ##############################################################
 # MOSTRA 2026-1
@@ -84,10 +91,9 @@
 
   - nome: "Computação e Sociedade"
     curso: "Ciência da Computação"
-    descricao: "Desinformação, LGPD, BigTechs e o Desenvolvimento Sustentável"
+    descricao: "Impactos éticos, sociais, econômicos e legais das tecnologias contemporâneas."
     data: "12/02/2026"
-    hora: "modo remoto"
-    local: "online"
+    local: "Virtual"
     linkprojetos: "/eventos/COMPSOC-CC-20252/"
 
 ##############################################################

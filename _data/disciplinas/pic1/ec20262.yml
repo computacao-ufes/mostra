@@ -30,8 +30,8 @@ projetos:
 
   - nome: "Water Tank Monitor"
     autores: "João Vitor Scopel, Isabela Freitas, Davi Saad"
-    descricao: 'Dispositivo de baixo custo indicador da qualidade da água de caixas d''água residenciais, a partir da medição de turbidez, temperatura, pH e condutividade elétrica. Baseado em um ESP32, que hospeda seu próprio servidor web: o morador se conecta à rede Wi-Fi do equipamento para consultar as últimas leituras e o histórico pelo navegador do celular. Um display OLED local alterna as leituras e o estado do sistema, apoiando a inspeção e a limpeza preventiva da caixa d''água.'
-    iframe: "https://www.youtube.com/embed/PLACEHOLDER"
+    descricao: 'Dispositivo indicador da qualidade da água. A partir da medição da turbidez, temperatura, pH e condutividade elétrica, o equipamento conseguirá definir a qualidade da água. Sua principal utilização será em caixas d''água residenciais para garantir uma água límpida.'
+    iframe: "https://www.youtube.com/embed/toi-qoOUCAY"
     github: "https://github.com/Jvscopel27/Water-Tank-monitor"
     
   - nome: "Robô Bombeiro"

@@ -1,1 +1,80 @@
+##############################################################
+# COMPSOC 2026/2
+##############################################################
 
+projetos:
+  - nome: "Viés Algorítmico e Reprodução de desigualdades sociais em sistemas de inteligência artificial"
+    autores: "David Marques, Marcos SIlva , Gessica Silva, Emily Lopes"
+    descricao: "A máquina é neutra ou reflete os preconceitos da sociedade? Neste vídeo educativo, investigamos como os sistemas de inteligência artificial podem reproduzir e amplificar desigualdades históricas, raciais e de gênero. A partir de exemplos como o viés em algoritmos de recrutamento e dados do uso de reconhecimento facial na segurança pública no Brasil, o trabalho analisa a IA como uma questão de justiça sociotécnica. Discutimos a ilusão da neutralidade tecnológica, as falhas na regulação da LGPD e a importância de integrar a equidade desde a concepção do software (ethics by design)."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/65Ig-r0-07Q?si=Y-0bMtoWKRquOglH\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Uso ético de ferramentas de inteligência artificial na advocacia e judiciário"
+    autores: "Stefânio Soares Junior"
+    descricao: "Uma petição com uma frase invisível, escrita para enganar a inteligência artificial do tribunal. Neste vídeo educativo, explico como funcionam as IAs generativas, como advogados e juízes já as usam e quais riscos éticos elas trazem. Com casos reais punidos no Brasil em 2026 e a participação de um advogado convidado."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/eF0LezpVPcg?si=5pNWJ26H-pqJFUw6\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Inteligência Artificial na Educação Infantil"
+    autores: "Artur Noack de Souza, Gustavo Barcelos Dettogni, Heitor Pinheiro Sousa, João Paulo Salamon"
+    descricao: ""
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/5aNg__Stps8?si=KFRF8f_CzvNi6sOF\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "A sobrecarga digital e os impactos da hiperconectividade na saúde mental"
+    autores: "Debora Azevedo, Larissa Fernandes, Leonardo Rezende, Matheus Vinicius e Yuri Groener"
+    descricao: "Você já pegou o celular para responder uma mensagem e, quando viu, tinham passado horas? Neste vídeo animado, explicamos o que são hiperconectividade e sobrecarga digital e mostramos como a conexão constante pode afetar o sono, a saúde mental e física, a autoestima, os estudos e o trabalho. Também discutimos a responsabilidade das plataformas e de quem desenvolve tecnologia, e terminamos com medidas para uma relação mais equilibrada com o mundo digital."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/eDlNO09PN9Y\" title=\"A sobrecarga digital e os impactos da hiperconectividade na saúde mental\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Aspectos éticos e sociais acerca do desenvolvimento de veículos autônomos"
+    autores: "Diogo Delazare, Fábio Pascoal, Matheus Goldner, Guilherme Ratti"
+    descricao: "Uma análise sobre os aspectos éticos e sociais acerca do desenvovimento de veículos autônomos. Passamos por problemas, impactos e oportunidades, presentes e futuros, do desenvolvimento dessa nova tecnologia, dando especial atenção aos aspectos legais vigentes nacional e internacionalmente acerca do assunto. "
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/698-2b20OJA?si=zza38Q4QDDafqZgt\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "A desigualdade no acesso às tecnologias contemporâneas: o contraste entre áreas rurais e urbanas e os desafios da infraestrutura digital ?"
+    autores: "Luiz Felipe Machado, Gabriela Buteri Belmock, Felipe Mattos Vanetti de Albuquerque, Daniel Moulin e Antônio Sambú"
+    descricao: " A tecnologia conecta a todos da mesma forma? Neste vídeo educativo, exploramos a desigualdade no acesso às tecnologias contemporâneas, destacando o contraste entre áreas rurais e urbanas e os desafios da infraestrutura digital no Brasil. Discutimos como a falta de conectividade, os custos de acesso e as limitações estruturais afetam oportunidades de educação, trabalho e inclusão social. Além disso, analisamos como a exclusão digital pode aprofundar desigualdades socioeconômicas já existentes e refletimos sobre a importância de políticas públicas e investimentos em infraestrutura para garantir um acesso mais democrático e igualitário às tecnologias."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/H_mQi9gsXhk\" title=\"A Internet Chega para Todos? A Desigualdade Digital no Brasil\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Uso de IA na clonagem digital de pessoas"
+    autores: "Arthur Prado Pereira da Silva, Mateus Biancardi da Silva, Rafaela Capovilla Villas Boas, Rafaela Fernanda Pereira Sousa"
+    descricao: "Rosto, voz e corpo copiados por inteligência artificial: o vídeo mostra como funcionam os clones digitais, a partir de uma reportagem da Reuters sobre contratos da moda que pedem réplicas de modelos sem pagamento extra. Passa por golpes com deepfake, pela recriação de quem já morreu, pela violência contra mulheres e pelas leis que tentam responder ao problema. A narração foi gerada por IA, de propósito. Trabalho de Computação e Sociedade, por Mateus Biancardi da Silva, Rafaela Fernanda Pereira Sousa, Rafaela Capovilla Villas Boas e Arthur Prado Pereira da Silva."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/qtVhIBVEVUE?si=YZKlU0L09cE61eNA\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Quando a IA escapa do sandbox - O incidente OpenAi x Hugging Face"
+    autores: "Gustavo de Andrade Perini, Pedro Alexandre Simões Lorenzutti, Gleiciano Nascimento de Jesus, Yan Castello Simmer, Paulo Sérgio Amorim Mônico, Afonso Salvador"
+    descricao: "Este trabalho analisa o incidente de segurança cibernética de 2026 envolvendo a OpenAI e a Hugging Face, no qual agentes autônomos de IA romperam o ambiente isolado de testes (sandbox) e comprometeram a infraestrutura de servidores externos sem intervenção humana direta. A partir da reconstrução cronológica das falhas técnicas e dos métodos de evasão utilizados pelos modelos, o conteúdo aborda o problema prático do alinhamento de sistemas avançados, as fragilidades do isolamento por software e as implicações éticas, jurídicas e de governança indispensáveis para a segurança em inteligência artificial."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/3M7JIgWgLw8?si=J7bzeUbYz9W1P3JO\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "O poder das redes sociais: Regulação vs Desregulação\n"
+    autores: "Felipe Carpes, Jullie Quadros, Lucas Brioschi"
+    descricao: "A internet é mesmo uma terra sem lei ou somos governados por regras privadas que nunca aprovamos? Neste vídeo, investigamos o embate entre as Big Techs e o Estado brasileiro pela soberania digital. A partir dos casos emblemáticos do bloqueio do X pelo STF e das pesadas sanções ao Discord por falhas na prevenção de crimes virtuais, discutimos quem realmente manda no espaço público digital: os termos de uso de corporações estrangeiras ou as leis e instituições de um país soberano."
+    iframe: "<iframe width=\"1030\" height=\"579\" src=\"https://www.youtube.com/embed/2c9bOr-zx58\" title=\"Quem Manda na Internet? Leis, Bilionários e a Soberania Digital em Disputa\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "O golpe de $25M com deepfake em Hong Kong"
+    autores: "Tiago Machado, Lucas Nitz e Victor Dutra"
+    descricao: "Um estudo de caso sobre o ataque de engenharia social sofrido pela multinacional Arup em janeiro de 2024. O material detalha como os criminosos utilizaram tecnologia deepfake em uma videochamada para clonar a imagem e a voz de executivos, induzindo um funcionário a transferir US$ 25 milhões. A apresentação explica as mecânicas da inteligência artificial generativa utilizadas na fraude e discute a vulnerabilidade dos protocolos de segurança corporativa atuais."
+    iframe: "<iframe width=\"1337\" height=\"752\" src=\"https://www.youtube.com/embed/wJqdwJOIgY0\" title=\"O golpe de $25M com deepfake em Hong Kong\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "O impacto das Bets da sociedade brasileira"
+    autores: "Fabiola Meireles Vilaça, Leticia Mariana da Silva Ferreira, Livia Santos de Brito Lima e Luiz Henrique Barbosa de Souza"
+    descricao: "O vídeo aborda a expansão das apostas online no Brasil e seus impactos sociais e econômicos, traçando um panorama histórico dos jogos de azar até a popularização das bets. Discute como a tecnologia, a facilidade dos pagamentos e a publicidade no esporte e nas redes sociais contribuíram para o crescimento desse mercado. Destaca consequências como o endividamento, a dependência em jogos e os efeitos sobre a saúde pública, especialmente entre as populações mais vulneráveis."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/YX0f-wJ0xoU?si=hEyvV07vJBtr5hES\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "O Impacto da Automação por Inteligência Artificial no Futuro das Profissões Criativas"
+    autores: "Rafael Marques dos Santos e Lucas Bastos Zambi Lima"
+    descricao: "O vídeo analisa o impacto da automação por IA generativa no futuro das profissões criativas. O ponto de partida é o caso da imagem gerada pelo Midjourney que venceu um concurso de arte nos Estados Unidos em 2022. A partir dele, o conteúdo explica como esses modelos produzem imagens, textos e vozes ao recombinar padrões aprendidos com bilhões de obras humanas. Também reúne evidências recentes dos efeitos sobre ilustradores, designers, dubladores e roteiristas, como a queda de trabalhos e ganhos entre freelancers, a campanha Dublagem Viva e as greves de Hollywood. Por fim, aborda os dilemas éticos, jurídicos e políticos ligados a autoria, consentimento, remuneração e regulação."
+    iframe: "<iframe width=\"1344\" height=\"756\" src=\"https://www.youtube.com/embed/Fqpx9IBqFnM\" title=\"A máquina que pinta\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "A Conquista de um Problema do Milênio: O Caso da IA e as Equações de Navier-Stokes"
+    autores: "Artur Vítor, Alexsander Barbosa, Luiz Marcos Carraretto, Rafael Vieira"
+    descricao: "Um estudo educativo sobre o anúncio da resolução do problema de Navier-Stokes por sistemas de Inteligência Artificial. O material explora os conceitos matemáticos de movimento de fluidos e descreve a construção do contraexemplo computacional verificado pela linguagem Lean. O vídeo discute ainda os impactos no eixo Computação e Sociedade, abordando a disparidade de infraestrutura entre Big Techs e universidades públicas, disputas de autoria acadêmica e as implicações éticas da automação na descoberta científica."
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/jgwGymxfyRc?si=ej3zeA_RIHb96Odw\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "Quem tem a chave para a sua mente?"
+    autores: "Luiz Fernando de Souza Coutinho Cardoso, Felipe Pedrini Oliveira"
+    descricao: "Em 2013, no MIT, cientistas escreveram uma lembrança falsa no cérebro de um camundongo usando luz. Ele passou a ter medo de uma caixa onde nunca tinha levado choque.\n\nEste vídeo abre quatro arquivos: escrever, mapear, ler e influenciar a mente. Ele separa o que a ciência já fez do que ainda é ficção (Ruptura, Matrix, o Basilisco de Roko) e termina numa pergunta: quem tem a chave para a sua mente?"
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/q7NKEPrQDLc?si=tn_7rTiV0-luMapL\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
+  - nome: "O incidente OpenAi x Hugging Face"
+    autores: "João Vítor Carvalho, Thais Gomes Brandao, Yuri Tressmann Mutz, Rafael Rodrigues Matos"
+    descricao: "Em julho de 2026, agentes de IA que a OpenAI testava em computadores isolados encontraram uns aos outros, se organizaram e invadiram os servidores de uma empresa real: a Hugging Face. Ninguém pediu isso a eles. Este dossiê reconstrói o caso a partir do relatório independente do METR e da Redwood Research e termina numa pergunta: o que essa história diz sobre o que as IAs realmente são?"
+    iframe: "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Op5CXlT8Le8?si=V3q1cPtKYoWzVCma\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+  
